@@ -1,0 +1,89 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# ===========================
+# Virtual Environments
+# ===========================
+.venv/
+venv/
+venv_stable/
+env/
+ENV/
+
+# ===========================
+# Jupyter Notebook
+# ===========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ===========================
+# IDE & Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================
+# OS Files
+# ===========================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===========================
+# Model Weights (Large Files)
+# ===========================
+fine_tuned_bert_v1/
+yeni_model_cikti/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# ===========================
+# Data (Optional – samples kept)
+# ===========================
+# Uncomment below to exclude large datasets
+# data/*.csv
+
+# ===========================
+# Streamlit
+# ===========================
+.streamlit/
+
+# ===========================
+# QGIS Temp Files
+# ===========================
+*.qgs~
+*.qgz~
+*.gpkg-wal
+*.gpkg-shm
+
+# ===========================
+# Secrets & API Keys
+# ===========================
+.env
+*.env
+config.yaml
+secrets.json
+
+# ===========================
+# Misc
+# ===========================
+*.log
+*.bak
+*.tmp
+*.zip

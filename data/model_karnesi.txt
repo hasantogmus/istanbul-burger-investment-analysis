@@ -1,0 +1,23 @@
+========================================
+📊 MODEL KARNESİ (PERFORMANS RAPORU)
+========================================
+Genel Doğruluk (Accuracy): %93.15
+
+Detaylı Sınıflandırma Raporu:
+                precision    recall  f1-score   support
+
+Negatif (Risk)       0.86      0.93      0.89        40
+          Nötr       1.00      0.25      0.40         4
+       Pozitif       0.96      0.96      0.96       102
+
+      accuracy                           0.93       146
+     macro avg       0.94      0.71      0.75       146
+  weighted avg       0.93      0.93      0.93       146
+
+
+Karmaşıklık Matrisi (Confusion Matrix):
+[[37  0  3]
+ [ 2  1  1]
+ [ 4  0 98]]
+
+========================================

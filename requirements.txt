@@ -1,0 +1,24 @@
+# Core NLP & Deep Learning
+transformers>=4.36.0
+torch>=2.1.0
+datasets>=2.16.0
+
+# Data Processing
+pandas>=2.1.0
+numpy>=1.26.0
+scikit-learn>=1.3.0
+
+# Geospatial
+folium>=0.15.0
+geopandas>=0.14.0
+
+# Web Scraping (Data Collection)
+undetected-chromedriver>=3.5.0
+selenium>=4.15.0
+
+# Dashboard / Visualization
+streamlit>=1.29.0
+streamlit-folium>=0.17.0
+
+# PDF Report Generation
+reportlab>=4.0.0
